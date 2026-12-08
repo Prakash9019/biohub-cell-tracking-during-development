@@ -1,0 +1,46 @@
+# Python / PyTorch / Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.nox/
+.tox/
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+.claude/
+.tools/
+tools/
+.a3_peek/
+*.swp
+*.swo
+
+# Large datasets & binary graph files (.geff / .csv)
+*.geff
+*.csv
+!sample_submission.csv
+
+# Heavy checkpoints & trained model weights
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.h5
+*.ckpt
+logs/
+checkpoints/
+runs/
+wandb/
+
+# OS specific
+.DS_Store
+Thumbs.db
